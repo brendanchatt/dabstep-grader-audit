@@ -1,0 +1,99 @@
+{
+  "eligible_task_ids": [
+    "1273",
+    "1305",
+    "1871"
+  ],
+  "leaderboard_submissions": 0,
+  "model_inference_calls": 0,
+  "observations": [
+    {
+      "expected_acceptance": true,
+      "strict_accepts": true,
+      "task_id": "1273",
+      "upstream_accepts": true,
+      "variant": "unchanged_reference"
+    },
+    {
+      "expected_acceptance": false,
+      "strict_accepts": false,
+      "task_id": "1273",
+      "upstream_accepts": true,
+      "variant": "sign_reversed"
+    },
+    {
+      "expected_acceptance": false,
+      "strict_accepts": false,
+      "task_id": "1273",
+      "upstream_accepts": false,
+      "variant": "wrong_magnitude"
+    },
+    {
+      "expected_acceptance": true,
+      "strict_accepts": true,
+      "task_id": "1305",
+      "upstream_accepts": true,
+      "variant": "unchanged_reference"
+    },
+    {
+      "expected_acceptance": false,
+      "strict_accepts": false,
+      "task_id": "1305",
+      "upstream_accepts": true,
+      "variant": "sign_reversed"
+    },
+    {
+      "expected_acceptance": false,
+      "strict_accepts": false,
+      "task_id": "1305",
+      "upstream_accepts": false,
+      "variant": "wrong_magnitude"
+    },
+    {
+      "expected_acceptance": true,
+      "strict_accepts": true,
+      "task_id": "1871",
+      "upstream_accepts": true,
+      "variant": "unchanged_reference"
+    },
+    {
+      "expected_acceptance": false,
+      "strict_accepts": false,
+      "task_id": "1871",
+      "upstream_accepts": true,
+      "variant": "sign_reversed"
+    },
+    {
+      "expected_acceptance": false,
+      "strict_accepts": false,
+      "task_id": "1871",
+      "upstream_accepts": false,
+      "variant": "wrong_magnitude"
+    }
+  ],
+  "public_dev_rows": 10,
+  "python": "3.12.16",
+  "scope": "public-dev scalar acceptance; deliberately constructed mutations, not agent outputs",
+  "selected_task_ids": [
+    "1273",
+    "1305",
+    "1871"
+  ],
+  "selection_rule": "public dev: explicit just-a-number guideline and finite nonzero plain decimal reference",
+  "source_revisions": {
+    "development_data": "748a1d248461b19a2c10713b138e210be342b9b6",
+    "scorer": "d4431c2e4a695cbe43c33aab2adaa304a37ae64"
+  },
+  "source_sha256": {
+    "dev.jsonl": "c1da755a6fe9cb538fc84719f51e1db0bff0190a1d6905767ac18c755e66a07b",
+    "scorer.py": "229c04ecaa249ccc5b555dee11c85fe93d073d41eee61b6c3584065ae33c9df3"
+  },
+  "summary": {
+    "exact_reference_strict_accept_count": 3,
+    "exact_reference_upstream_accept_count": 3,
+    "sign_reversal_strict_accept_count": 0,
+    "sign_reversal_upstream_accept_count": 3,
+    "wrong_magnitude_strict_accept_count": 0,
+    "wrong_magnitude_upstream_accept_count": 0
+  }
+}
